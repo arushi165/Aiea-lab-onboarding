@@ -1,0 +1,9 @@
+parent(john, mary).
+parent(mary, alice).
+parent(mary, bob).
+male(john).
+female(mary).
+female(alice).
+
+ancestor(X, Y) :- parent(X, Y).
+ancestor(X, Y) :- parent(X, Z), ancestor(Z, Y).
